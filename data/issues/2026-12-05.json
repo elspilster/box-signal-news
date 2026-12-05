@@ -1,54 +1,110 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T11:54:03.949032+00:00",
+  "updated": "2026-12-05T20:27:28.299785+00:00",
   "stories": [
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "title": "Brentford v Manchester City: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+      "summary": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Tables | Top scorers | And email Scott Manchester City get the ball rolling. Dias goes long down the right but can’t find Ndiaye. Lewis-Potter gets Brent",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T20:19:49+00:00"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
       "source": "BBC News",
       "category": "World",
-      "published": "2026-12-05T11:46:11+00:00"
+      "published": "2026-12-05T20:16:36+00:00"
     },
     {
-      "title": "Burn extends Newcastle deal until summer of 2028",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-      "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+      "title": "Trump through to UK Championships final for third time in a row",
+      "url": "https://www.bbc.co.uk/sport/snooker/videos/cqkgm2krp403o?at_medium=RSS&at_campaign=rss",
+      "summary": "Judd Trump is through to the UK Championships final for the third time in a row after winning against China's Chang Bingyu by six frames to four.",
       "source": "BBC Sport",
       "category": "Sport",
-      "published": "2026-12-05T11:41:23+00:00"
+      "published": "2026-12-05T20:10:17+00:00"
     },
     {
-      "title": "Chelsea v Liverpool: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
-      "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Tables | Top scorers | Follow us on Bluesky Virgil van Dijk has explained his thinking behind organising a visit to Liverpool’s museum for the first-",
+      "title": "Leicester put five past non-league Dover to reach third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
+      "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T20:10:12+00:00"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-05T20:08:19+00:00"
+    },
+    {
+      "title": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
+      "url": "https://www.theguardian.com/football/2026/dec/05/jason-wilcoxs-directors-box-expendable-as-managers",
+      "summary": "Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout “I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected former player said to me a couple of weeks ago. He h",
       "source": "The Guardian",
       "category": "Sport",
-      "published": "2026-12-05T11:39:34+00:00"
+      "published": "2026-12-05T20:00:34+00:00"
     },
     {
-      "title": "Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live",
-      "summary": "News, updates and discussion before Saturday’s games Today’s fixtures | Latest tables | Get in touch via email I thought I would get some emails about Barney’s United article and, inevitably, I have. Joshua Keeling gets ",
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+      "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the la",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-05T19:55:22+00:00"
+    },
+    {
+      "title": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
+      "url": "https://www.theguardian.com/football/2026/dec/05/england-ukraine-womens-world-cup-playoff-second-leg-match-report",
+      "summary": "Playoff final second leg: England 3-0 Ukraine (7-0 on agg) Russo, Mead and Stanway score as Bronze gets 150th cap Tick the checkbox. England have qualified for 2027’s Women’s World Cup and will head to Brazil to join in ",
       "source": "The Guardian",
       "category": "Sport",
-      "published": "2026-12-05T11:36:00+00:00"
+      "published": "2026-12-05T19:44:36+00:00"
     },
     {
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "summary": "Blaise Metreweli says use of AI in warfare is bringing frontline of war ‘closer to home’ The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian u",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-05T11:28:06+00:00"
+      "title": "Pochettino credits players after 'tough' day",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T19:40:41+00:00"
     },
     {
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truc",
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T19:31:15+00:00"
+    },
+    {
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T19:27:35+00:00"
+    },
+    {
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and intern",
       "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-05T11:24:02+00:00"
+      "category": "Technology",
+      "published": "2026-12-05T19:15:21+00:00"
+    },
+    {
+      "title": "Eight-try Gloucester crush lacklustre Newcastle",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmglrg612wzko?at_medium=RSS&at_campaign=rss",
+      "summary": "Gloucester cruise to a 53-21 win over lacklustre Newcastle Red Bulls as they run in eight tries at Kingsholm.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T19:14:07+00:00"
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -56,7 +112,383 @@
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "source": "BBC News",
       "category": "World",
-      "published": "2026-12-05T11:20:56+00:00"
+      "published": "2026-12-05T19:04:15+00:00"
+    },
+    {
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with it",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-05T19:00:35+00:00"
+    },
+    {
+      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email , free app or daily ",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-05T19:00:33+00:00"
+    },
+    {
+      "title": "Two men die in Channel crossing after girl's death",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-05T18:59:11+00:00"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-05T18:55:01+00:00"
+    },
+    {
+      "title": "Frank stunned as Palace suffer late heartbreak twice in four days",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T18:48:04+00:00"
+    },
+    {
+      "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
+      "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-coventry-premier-league-match-report",
+      "summary": "“Not ideal” was Mauricio Pochettino’s pithy take on being stuck at Manchester United’s Carrington training base for “three and a half hours trying to get out” after protesters against the ownership blockaded the team bus",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T18:45:25+00:00"
+    },
+    {
+      "title": "Grimsby score stoppage-time winner to beat Oldham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o?at_medium=RSS&at_campaign=rss",
+      "summary": "Andy Cook scores a stoppage-time winner for Grimsby as they beat Oldham 3-2 in the second round of the FA Cup.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T18:34:42+00:00"
+    },
+    {
+      "title": "York put six past Carlisle to reach third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
+      "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T18:31:23+00:00"
+    },
+    {
+      "title": "Sang strikes twice in Shrewsbury comeback win against Burton",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro?at_medium=RSS&at_campaign=rss",
+      "summary": "Tom Sang scores twice as Shrewsbury come from behind to beat Burton Albion 3-2 and progress to the third round of the FA Cup.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T18:10:15+00:00"
+    },
+    {
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T18:09:12+00:00"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-05T18:08:07+00:00"
+    },
+    {
+      "title": "Judd Trump digs in at UK Championship to prevent landmark all-Chinese final",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/judd-trump-uk-snooker-championship-final-chang-bingyu",
+      "summary": "Briton holds off Chang to claim hard-fought victory Zhang Anda and Wu Yize meet in second semi-final Judd Trump shrugged off the tenacious challenge of China’s Chang Bingyu to book his place in his third consecutive UK C",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T18:03:28+00:00"
+    },
+    {
+      "title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
+      "url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
+      "summary": "A performance of real conviction and verve against a flagging Liverpool offers a turning point for a manager finally arriving at his most potent XI It’s remarkable the difference three days can make. In the fourth minute",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T17:59:26+00:00"
+    },
+    {
+      "title": "Trump beats Chang to reach third UK final in a row",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T17:58:03+00:00"
+    },
+    {
+      "title": "Burrowes scores twice as Wigan beat Barnsley",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq4gnr1dzprno?at_medium=RSS&at_campaign=rss",
+      "summary": "Brad Burrowes scores two first-half goals as Wigan Athletic beat Barnsley 2-1 to reach the FA Cup third round.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T17:56:55+00:00"
+    },
+    {
+      "title": "Leicester edge thriller after Searle and Van der Flier give Harlequins too much to do",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/harlequins-leicester-prem-rugby-union-match-report",
+      "summary": "Harlequins 28-32 Leicester Searle’s five kicks help leaders go five points clear Leicester march on at the top of the table. A bonus-point win at Harlequins may sound fairly routine for the Tigers, but they made it as ha",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T17:51:14+00:00"
+    },
+    {
+      "title": "McLaughlin winner sends Mansfield past Colchester in FA Cup second round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym13xzx93o?at_medium=RSS&at_campaign=rss",
+      "summary": "Stephen McLaughlin's first-half header earns Mansfield a 1-0 win over Colchester in the second round of the FA Cup.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T17:39:01+00:00"
+    },
+    {
+      "title": "Former Stockport County player Stokes hits double to send Reading through",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
+      "summary": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T17:30:38+00:00"
+    },
+    {
+      "title": "Exeter upset League One Stevenage to reach FA Cup third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o?at_medium=RSS&at_campaign=rss",
+      "summary": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T17:21:00+00:00"
+    },
+    {
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on polluti",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-05T17:00:31+00:00"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-05T16:59:38+00:00"
+    },
+    {
+      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+      "summary": "Police investigation has begun, officials say, into death of child who was Turkish national A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday the child was 11 years",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-05T16:49:57+00:00"
+    },
+    {
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+      "summary": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T16:39:43+00:00"
+    },
+    {
+      "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+      "summary": "Xabi Alonso says Chelsea produced their \"most complete performance of the year\" in a dominant 3-0 win against Liverpool at Stamford Bridge.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T16:36:06+00:00"
+    },
+    {
+      "title": "Il Etait Temps imperious in Tingle Creek but Cristal D’Estruval suffers fatal injury",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/05/horse-racing-tingle-creek-bumper-sandown-card-live",
+      "summary": "Il Etait Temps was sent off at 1-3 to join a list of celebrated dual winners of the Tingle Creek at Sandown 1. MONTREGARD (Richie McLernon) 5-2 fav; 2. Ain’t That A Shame, 3. Off The Jury. 11 ran. Five to jump now, Cruz ",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T16:27:27+00:00"
+    },
+    {
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that ",
+      "source": "The Guardian",
+      "category": "Business",
+      "published": "2026-12-05T16:23:16+00:00"
+    },
+    {
+      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Red Bull's Isack Hadjar takes a maiden Formula 1 pole position for the season-closing Abu Dhabi Grand Prix.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T16:13:09+00:00"
+    },
+    {
+      "title": "Isack Hadjar dominates to claim maiden F1 pole position at Abu Dhabi GP",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/isack-hadjar-dominates-to-claim-maiden-f1-pole-position-at-abu-dhabi-gp",
+      "summary": "Red Bull driver outpaces Antonelli and Russell ‘To clinch pole on final attempt, I’m very happy’ The broad grin said it all for Isack Hadjar as the young Frenchman relished his maiden Formula One pole position, secured a",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T16:03:37+00:00"
+    },
+    {
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-05T15:56:01+00:00"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-05T15:55:50+00:00"
+    },
+    {
+      "title": "Elina Svitolina’s car-crash interview laid bare the strain of playing through war",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "summary": "Elina Svitolina’s interview on Ukrainian TV about her split from Gaël Monfils has alienated fans. It also lays bare the strain of playing on while Ukraine is under attack Tennis is no stranger to the epic meltdown. But E",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T15:46:03+00:00"
+    },
+    {
+      "title": "Windowsill pipe bomb explosion treated as 'sectarian hate crime'",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q85482xngo?at_medium=RSS&at_campaign=rss",
+      "summary": "A security alert in Londonderry has ended after a \"viable pipe bomb-type device\" exploded outside a house.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-05T15:40:17+00:00"
+    },
+    {
+      "title": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
+      "url": "https://www.theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
+      "summary": "Investigation found Karen Booth made serious clinical errors and performed operations beyond her abilities, BBC reports A heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed b",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-05T15:37:33+00:00"
+    },
+    {
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategis",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-05T15:20:27+00:00"
+    },
+    {
+      "title": "Chelsea's 'most complete' performance of season - Alonso",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T15:12:29+00:00"
+    },
+    {
+      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi ar",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-05T14:07:48+00:00"
+    },
+    {
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-05T13:49:14+00:00"
+    },
+    {
+      "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+      "summary": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare The hea",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-05T13:31:47+00:00"
+    },
+    {
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truc",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-05T13:01:34+00:00"
+    },
+    {
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-05T12:57:42+00:00"
+    },
+    {
+      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+      "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coa",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-05T12:52:49+00:00"
+    },
+    {
+      "title": "Glory for Gardner as Sydney Sixers surge to WBBL triumph in dramatic defeat of Perth",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/wbbl-sydney-sixers-perth-scorchers-final-match-report",
+      "summary": "Perth Scorchers 9-123; Sydney Sixers 9-124 Sixers become first WBBL franchise to win three titles Ashleigh Gardner’s greatest individual season in WBBL history has ended with a Sydney Sixers title, after they survived an",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-05T12:33:02+00:00"
+    },
+    {
+      "title": "Are weather forecasts predicting a cold snap next week?",
+      "url": "https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sarah Keith-Lucas looks at whether there's any cold or snowy weather predicted for the rest of December.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-05T12:25:29+00:00"
+    },
+    {
+      "title": "Bare-knuckle boxer dies after collapsing during fight",
+      "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+      "summary": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-05T12:10:47+00:00"
+    },
+    {
+      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+      "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says Dr Emma, offering me a jar of expensive-looking dietary",
+      "source": "The Guardian",
+      "category": "Technology",
+      "published": "2026-12-05T12:00:27+00:00"
+    },
+    {
+      "title": "‘I used to put my kids in the car’: the problems faced by female delivery drivers",
+      "url": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
+      "summary": "Childcare and access to toilets are among the issues cited by women working in the sector in the UK “Please can I use your toilet?” Catherine Meechan asks a member of staff at a restaurant where she was collecting a bag ",
+      "source": "The Guardian",
+      "category": "Business",
+      "published": "2026-12-05T12:00:26+00:00"
+    },
+    {
+      "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+      "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sal",
+      "source": "The Guardian",
+      "category": "Business",
+      "published": "2026-12-05T12:00:26+00:00"
     },
     {
       "title": "Wildlife charity launches winter bird appeal",
@@ -75,44 +507,12 @@
       "published": "2026-12-05T11:00:24+00:00"
     },
     {
-      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-      "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coa",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-05T11:00:24+00:00"
-    },
-    {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
       "source": "BBC News",
-      "category": "World",
+      "category": "Technology",
       "published": "2026-12-05T10:59:40+00:00"
-    },
-    {
-      "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T10:27:55+00:00"
-    },
-    {
-      "title": "Mostly dry but murky cloud and fog persists for much of UK",
-      "url": "https://www.bbc.co.uk/weather/articles/c3vg2n8ndxego?at_medium=RSS&at_campaign=rss",
-      "summary": "Cloudy, misty and damp weather will continue to dominate in the south this weekend. Northern areas could see something brighter and colder after initial rain.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-05T10:10:47+00:00"
-    },
-    {
-      "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
-      "summary": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T10:09:37+00:00"
     },
     {
       "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
@@ -123,17 +523,9 @@
       "published": "2026-12-05T10:09:33+00:00"
     },
     {
-      "title": "Wales eyeing history again in World Cup bid",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T10:06:03+00:00"
-    },
-    {
-      "title": "Polish bare-knuckle fighter Janusz Magdon dies after bout, say promoters",
+      "title": "Polish bare-knuckle fighter Janusz Magdon dies after bout",
       "url": "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout",
-      "summary": "Gromda, the Polish bare-knuckle fight promoter, issued a statement announcing death of the 38-year-old The Polish bare-knuckle fighter Janusz Magdon has died after he collapsed during a bout, according to Gromda, the Pol",
+      "summary": "Thirty-eight year old convulsed on the mat ‘This is a huge tragedy and a shock,’ say promoters The Polish bare-knuckle fighter Janusz Magdon has died after he collapsed during a bout. The promoters, Gromda, issued a stat",
       "source": "The Guardian",
       "category": "Sport",
       "published": "2026-12-05T10:04:53+00:00"
@@ -243,14 +635,6 @@
       "published": "2026-12-05T08:29:27+00:00"
     },
     {
-      "title": "Toone's England comeback a show of character",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T08:00:37+00:00"
-    },
-    {
       "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
       "url": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
       "summary": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talent Conservative activists say the party’s now-paused parliamentary selection system is in chaos, with o",
@@ -283,14 +667,6 @@
       "published": "2026-12-05T07:48:33+00:00"
     },
     {
-      "title": "Who am I? Guess WSL star No 14",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Work out the identity of today's player in as few attempts as possible.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T07:31:09+00:00"
-    },
-    {
       "title": "I planned to travel and run a marathon - then bowel disease left me fighting for my life",
       "url": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o?at_medium=RSS&at_campaign=rss",
       "summary": "Megan Turnpenney was left needing the toilet up to 30 times a day as she battled the condition.",
@@ -307,19 +683,11 @@
       "published": "2026-12-05T07:13:55+00:00"
     },
     {
-      "title": "Man-management is harder without full control of your club - Pulis",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T07:12:34+00:00"
-    },
-    {
       "title": "FT journalists escalate row over order to return to office four days a week",
       "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
       "summary": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for move Journalists at the Financial Times have escalated a row over management plans to order staff ",
       "source": "The Guardian",
-      "category": "UK",
+      "category": "Business",
       "published": "2026-12-05T07:00:20+00:00"
     },
     {
@@ -347,22 +715,6 @@
       "published": "2026-12-05T06:56:25+00:00"
     },
     {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
-      "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T06:53:35+00:00"
-    },
-    {
-      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T06:47:58+00:00"
-    },
-    {
       "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
       "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
       "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling ",
@@ -383,13 +735,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
       "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "World",
       "published": "2026-12-05T06:02:51+00:00"
     },
     {
       "title": "How The Greatest Showman fell in love with Norwich City",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
+      "summary": "Hollywood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
       "source": "BBC News",
       "category": "UK",
       "published": "2026-12-05T06:02:09+00:00"
@@ -425,14 +777,6 @@
       "source": "BBC News",
       "category": "UK",
       "published": "2026-12-05T05:10:55+00:00"
-    },
-    {
-      "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-      "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
-      "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – ",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-05T05:00:16+00:00"
     },
     {
       "title": "At least two Australians among miners taken hostage in Pakistan",
@@ -475,19 +819,11 @@
       "published": "2026-12-05T03:30:20+00:00"
     },
     {
-      "title": "Australian sprint prodigy breaks Raelene Boyle’s 58-year-old U20 200m record at age of 15",
-      "url": "https://www.theguardian.com/sport/2026/dec/05/australia-sprint-teenager-charlotte-ehioghae-breaks-national-junior-200m-record",
-      "summary": "Charlotte Ehioghae runs 22.53s for seventh-fastest U18 time in history Uwezo Lubenda wins 100m at All-Schools Athletics Championships Teenage sensation Charlotte Ehioghae has sprinted into the record books on the opening",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-05T03:17:33+00:00"
-    },
-    {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "source": "BBC News",
-      "category": "World",
+      "category": "Business",
       "published": "2026-12-05T02:34:15+00:00"
     },
     {
@@ -503,16 +839,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "source": "BBC News",
-      "category": "World",
+      "category": "Business",
       "published": "2026-12-05T02:08:26+00:00"
-    },
-    {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-05T02:00:24+00:00"
     },
     {
       "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
@@ -539,19 +867,19 @@
       "published": "2026-12-05T01:35:10+00:00"
     },
     {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
       "source": "BBC News",
       "category": "World",
-      "published": "2026-12-05T01:32:05+00:00"
+      "published": "2026-12-05T01:32:28+00:00"
     },
     {
       "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
       "url": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
       "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Entertainment",
       "published": "2026-12-05T01:00:02+00:00"
     },
     {
@@ -561,22 +889,6 @@
       "source": "BBC News",
       "category": "Technology",
       "published": "2026-12-05T01:00:00+00:00"
-    },
-    {
-      "title": "Murphy calls foul on himself in classy display of sportsmanship",
-      "url": "https://www.bbc.co.uk/sport/snooker/videos/cw33gjemp461o?at_medium=RSS&at_campaign=rss",
-      "summary": "Shaun Murphy shows his sportsmanship by calling a foul on himself during his UK Championship quarter-final against China's Wu Yize, despite the infringement appearing to go unnoticed by the referee. Yize went on to win t",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T00:51:24+00:00"
-    },
-    {
-      "title": "Trump edges out O’Sullivan as three Chinese players make UK Championship last four",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/judd-trump-ronnie-osullivan-chang-bingyu-uk-championship-snooker",
-      "summary": "Trump holds off rival to win dramatic quarter-final 6-4 Chang Bingyu, Wu Yize and Zhang Anda into semis Judd Trump spoiled Ronnie O’Sullivan’s upcoming 51st birthday with a 6-4 quarter-final win in York, but elsewhere it",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-05T00:46:18+00:00"
     },
     {
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
@@ -595,14 +907,6 @@
       "published": "2026-12-05T00:11:21+00:00"
     },
     {
-      "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-      "url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-      "summary": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-05T00:05:29+00:00"
-    },
-    {
       "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
       "summary": "The party wants under-16s to be allowed to work until 21:00 and a two-hour limit on Sunday shifts to be axed.",
@@ -611,20 +915,12 @@
       "published": "2026-12-04T23:45:37+00:00"
     },
     {
-      "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T23:36:57+00:00"
-    },
-    {
-      "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
-      "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T23:23:04+00:00"
+      "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+      "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+      "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’ Thousands of former miners will receive higher pensions after the government agreed to release £1.2bn to their scheme,",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-04T23:38:44+00:00"
     },
     {
       "title": "Why are Cubans scavenging for goods on a beach?",
@@ -641,14 +937,6 @@
       "source": "BBC Sport",
       "category": "Sport",
       "published": "2026-12-04T22:51:24+00:00"
-    },
-    {
-      "title": "Biting row in heavyweight bout before McKenna defends title",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Vladyslav Sirenko says he was bitten by former heavyweight champion Charles Martin during their fight in Riyadh, while Ireland's Aaron McKenna defends his middleweight title.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T22:18:42+00:00"
     },
     {
       "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
@@ -671,32 +959,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
       "source": "BBC News",
-      "category": "World",
+      "category": "Entertainment",
       "published": "2026-12-04T21:55:57+00:00"
-    },
-    {
-      "title": "Livingston come from behind to beat Raith Rovers",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T21:55:35+00:00"
-    },
-    {
-      "title": "Bristol hold off Bath to clinch impressive win",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvp86y9zp360o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bristol hold-off a Bath comeback to seal an impressive 38-26 victory and leapfrog their rivals in the Prem table and move up to second.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T21:40:02+00:00"
-    },
-    {
-      "title": "Ospreys humbled at home by champions Leinster",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq3dgm38ld83o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ospreys are again humbled at their new St Helen's home as United Rugby Championship holders Leinster eased to a seven-try victory.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T21:38:54+00:00"
     },
     {
       "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
@@ -715,14 +979,6 @@
       "published": "2026-12-04T21:14:42+00:00"
     },
     {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T20:54:46+00:00"
-    },
-    {
       "title": "Chancellor confirms £1.2bn miners' pension cash move",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
       "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
@@ -731,20 +987,20 @@
       "published": "2026-12-04T20:51:29+00:00"
     },
     {
-      "title": "Woods still off the pace but going in 'right direction'",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Tiger Woods makes \"step in the right direction\" after a marginally improved second round at the Hero World Challenge in the Bahamas.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T20:50:21+00:00"
-    },
-    {
       "title": "British runner still in intensive care after crash",
       "url": "https://www.bbc.co.uk/news/articles/cxm2my53p66do?at_medium=RSS&at_campaign=rss",
       "summary": "Mike Humphreys was flown to Medellín and remains in intensive care after surgery, say his family.",
       "source": "BBC News",
       "category": "UK",
       "published": "2026-12-04T20:32:58+00:00"
+    },
+    {
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-04T20:03:12+00:00"
     },
     {
       "title": "Champions Cup set to be cut to 16 teams and adopt a knockout format from 2030",
@@ -775,16 +1031,8 @@
       "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
       "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the wa",
       "source": "The Guardian",
-      "category": "UK",
+      "category": "Business",
       "published": "2026-12-04T19:37:56+00:00"
-    },
-    {
-      "title": "Javokhir Sindarov closes in on world chess title after nerve-searing Game 9 draw with Gukesh Dommaraju",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw",
-      "summary": "Sindarov retains two-point lead with five games left Both players survive dramatic two-way time scramble US regulators sue Fide president over alleged fraud Javokhir Sindarov survived a nerve-searing two-way time scrambl",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-04T19:35:56+00:00"
     },
     {
       "title": "State pension and child maintenance sites back online after cyber-attack",
@@ -803,36 +1051,12 @@
       "published": "2026-12-04T19:24:07+00:00"
     },
     {
-      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-      "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-      "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Irel",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-04T19:14:04+00:00"
-    },
-    {
       "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
       "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
       "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-04T19:02:19+00:00"
-    },
-    {
-      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-      "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinfor",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-04T18:49:14+00:00"
-    },
-    {
-      "title": "Fans will start to trust me when Man Utd win games - Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T18:49:00+00:00"
     },
     {
       "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
@@ -843,14 +1067,6 @@
       "published": "2026-12-04T18:38:47+00:00"
     },
     {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T18:34:47+00:00"
-    },
-    {
       "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
       "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
@@ -859,19 +1075,11 @@
       "published": "2026-12-04T18:26:00+00:00"
     },
     {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-04T18:19:52+00:00"
-    },
-    {
       "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
       "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
       "summary": "Proposal to extend fee to streamers faces growing backlash, with MPs reporting ‘a lot of incoming’ from constituents MPs are facing a groundswell of opposition to a plan to make subscribers of Netflix and other streaming",
       "source": "The Guardian",
-      "category": "UK",
+      "category": "Business",
       "published": "2026-12-04T18:16:11+00:00"
     },
     {
@@ -879,7 +1087,7 @@
       "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
       "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he r",
       "source": "The Guardian",
-      "category": "UK",
+      "category": "Technology",
       "published": "2026-12-04T18:12:21+00:00"
     },
     {
@@ -889,22 +1097,6 @@
       "source": "The Guardian",
       "category": "Business",
       "published": "2026-12-04T18:11:59+00:00"
-    },
-    {
-      "title": "Verstappen’s rollercoaster ride ends on a high with more to come in 2027",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/verstappens-rollercoaster-ride-ends-on-a-high-with-more-to-come-in-2027",
-      "summary": "The Red Bull driver considered quitting F1 a few months ago but goes into the Abu Dhabi GP with a renewed swagger As the Formula One season draws to a close in Abu Dhabi this weekend, Max Verstappen might once more consi",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-04T18:01:47+00:00"
-    },
-    {
-      "title": "Girl dies after Channel small boat crossing attempt",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
-      "summary": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-04T17:49:21+00:00"
     },
     {
       "title": "Reform deputy calls for transparency after zoo award",
@@ -943,7 +1135,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
       "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
       "source": "BBC News",
-      "category": "World",
+      "category": "Entertainment",
       "published": "2026-12-04T17:17:58+00:00"
     },
     {
@@ -951,7 +1143,7 @@
       "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
       "summary": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artif",
       "source": "The Guardian",
-      "category": "UK",
+      "category": "Technology",
       "published": "2026-12-04T17:12:59+00:00"
     },
     {
@@ -995,22 +1187,6 @@
       "published": "2026-12-04T16:43:44+00:00"
     },
     {
-      "title": "F1 season finale, big Premier League derbies and NFL action – follow with us",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
-      "summary": "Here’s how to follow along with our coverage – the finest writing and up-to-the-minute reports Continue reading...",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-04T16:19:45+00:00"
-    },
-    {
-      "title": "Makybe Diva’s three Melbourne Cups allegedly melted into gold bars",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/makybe-diva-melbourne-cups-allegedly-melted-into-gold-bars",
-      "summary": "The trophies, awarded to owners with an estimated value of $3m (£1.5m), were among a number of items stolen during a series of break-ins Australian police believe that three Melbourne Cups won by the legendary mare Makyb",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-04T16:06:11+00:00"
-    },
-    {
       "title": "We tested thousands of holiday gifts. These 150 made the cut",
       "url": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
       "summary": "The holidays are here. Our team spent a year testing products, and the last few months obsessively testing gifts of all kinds Nothing says holiday cheer quite like panic-browsing websites and p between 47 open tabs in ma",
@@ -1041,14 +1217,6 @@
       "source": "BBC News",
       "category": "UK",
       "published": "2026-12-04T15:32:43+00:00"
-    },
-    {
-      "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T15:14:51+00:00"
     },
     {
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -1123,6 +1291,14 @@
       "published": "2026-12-04T13:55:17+00:00"
     },
     {
+      "title": "England unthinkable without 150-cap Bronze",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-04T13:37:14+00:00"
+    },
+    {
       "title": "Parcel-theft victims tackle the crimes police can't stop",
       "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
       "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
@@ -1187,14 +1363,6 @@
       "published": "2026-12-04T12:17:21+00:00"
     },
     {
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential s",
-      "source": "The Guardian",
-      "category": "Technology",
-      "published": "2026-12-04T12:01:26+00:00"
-    },
-    {
       "title": "Celine Dion announces first UK concerts in eight years",
       "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
       "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
@@ -1235,30 +1403,6 @@
       "published": "2026-12-04T11:36:23+00:00"
     },
     {
-      "title": "'I need to fix it' - Woods admits mistakes after rusty return to golf",
-      "url": "https://www.bbc.co.uk/sport/golf/videos/c8g46ew79ve2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Tiger Woods says he has \"a lot to fix\" but physically felt \"fine\" after shooting a five-over-par 77 in the first round of the Hero World Challenge - a round which marked the American's return to competitive golf for the ",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T11:36:01+00:00"
-    },
-    {
-      "title": "Future of large hydroelectric power project in Scottish Highlands in doubt",
-      "url": "https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem",
-      "summary": "Ofgem approves Coire Glas plan for state support – but SSE disappointed by details and will ‘carefully consider’ next steps The future of a £3bn plan to build one of Great Britain’s first hydroelectric power projects in ",
-      "source": "The Guardian",
-      "category": "Business",
-      "published": "2026-12-04T11:21:06+00:00"
-    },
-    {
-      "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
-      "url": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
-      "summary": "Index of blue-chip shares extends rally that has included a series of record highs this year The UK’s FTSE 100 share index has broken through the 11,000-point barrier for the first time. The index of blue-chip shares lis",
-      "source": "The Guardian",
-      "category": "Business",
-      "published": "2026-12-04T11:19:09+00:00"
-    },
-    {
       "title": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes",
       "summary": "Contradictions marked the ‘good billionaire’ who fought for reproductive rights and fairer taxation. But he understood his tenuous position It is one of several absurdities of American life that until Tuesday, large swat",
@@ -1291,156 +1435,12 @@
       "published": "2026-12-04T10:09:32+00:00"
     },
     {
-      "title": "Why are so many people celebrating the struggles of the great Nikola Jokić?",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba",
-      "summary": "The Nuggets star’s haters have been sharpening their knives ever since he rose to prominence. Now they’re ready to feast Had somebody watched Wednesday night’s Philadelphia 76ers-Denver Nuggets game with no knowledge of ",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-04T10:00:43+00:00"
-    },
-    {
       "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
       "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
       "summary": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in ",
       "source": "The Guardian",
       "category": "Technology",
       "published": "2026-12-04T10:00:42+00:00"
-    },
-    {
-      "title": "National Trust buys block of land on Jurassic Coast",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
-      "source": "BBC News",
-      "category": "Science",
-      "published": "2026-12-04T09:58:48+00:00"
-    },
-    {
-      "title": "Why are we shy, and can we change? - video",
-      "url": "https://www.theguardian.com/science/video/2026/dec/04/why-are-we-shy-and-can-we-change-video",
-      "summary": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it some",
-      "source": "The Guardian",
-      "category": "Science",
-      "published": "2026-12-04T09:56:01+00:00"
-    },
-    {
-      "title": "Kane Williamson: ‘The best-ever fail a hell of a lot more than they succeed’",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/kane-williamson-the-best-ever-fail-a-hell-of-a-lot-more-than-they-succeed",
-      "summary": "Cricket’s philosopher-king reflects on the ‘sad mess’ of sandpapergate, England’s Bazball era and his shock international retirement “I’m definitely concerned,” Kane Williamson says as he considers the precarious future ",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-04T08:00:38+00:00"
-    },
-    {
-      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-      "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email , free app or daily news podcast A former ",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-04T07:59:53+00:00"
-    },
-    {
-      "title": "Police hunt for gunman after man shot dead at Sydney pub",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-      "summary": "Shooting at Canley hotel in Sydney’s south-west appears to be ‘targeted attack’, police say Get our breaking news email , free app or daily news podcast A gunman remains at large after walking into a suburban Sydney pub ",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-04T07:08:07+00:00"
-    },
-    {
-      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-      "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive aft",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-04T07:00:39+00:00"
-    },
-    {
-      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-      "summary": "The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds Plans to build 140 datacentres in the UK could leave the sector using more than half the electricity",
-      "source": "The Guardian",
-      "category": "Technology",
-      "published": "2026-12-04T07:00:38+00:00"
-    },
-    {
-      "title": "Trump seems more than willing to hand control to the Huang gang",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-      "summary": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future There were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of",
-      "source": "The Guardian",
-      "category": "Technology",
-      "published": "2026-12-04T07:00:37+00:00"
-    },
-    {
-      "title": "The quickest FA Cup goal that will never be watched again",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-04T06:35:58+00:00"
-    },
-    {
-      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-      "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-      "source": "BBC News",
-      "category": "Science",
-      "published": "2026-12-04T06:28:28+00:00"
-    },
-    {
-      "title": "Who are the winners and losers from the Scottish Budget?",
-      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
-      "source": "BBC News",
-      "category": "Business",
-      "published": "2026-12-04T06:26:00+00:00"
-    },
-    {
-      "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
-      "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
-      "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "published": "2026-12-04T06:07:31+00:00"
-    },
-    {
-      "title": "The survivor who still can't go home 100 days after Nepal flood",
-      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
-      "source": "BBC News",
-      "category": "Science",
-      "published": "2026-12-04T06:01:06+00:00"
-    },
-    {
-      "title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
-      "summary": "The North Sea enterprise is still thought vital to the UK economy and energy security. In fact it is an industry nearing its end For small, anxious countries with limited natural resources, it can be hard to accept that ",
-      "source": "The Guardian",
-      "category": "Business",
-      "published": "2026-12-04T06:00:37+00:00"
-    },
-    {
-      "title": "‘It was the release of trauma’: how boxing is helping abuse survivors",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/release-trauma-how-boxing-helping-abuse-survivors-fight-forward",
-      "summary": "Women who have endured domestic violence are being helped by a programme that gives them back confidence and power. As one participant says: ‘With the exception of the abuse, there’s nothing more scary than stepping into",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-04T06:00:37+00:00"
-    },
-    {
-      "title": "Watch: Packages stolen from doorways tracked by BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss",
-      "summary": "Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-04T05:59:48+00:00"
-    },
-    {
-      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-      "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-      "summary": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of ",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-04T05:24:48+00:00"
     }
   ]
 }

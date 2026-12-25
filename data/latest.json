@@ -1,14 +1,230 @@
 {
   "date": "2026-12-25",
-  "updated": "2026-12-25T01:18:28.937703+00:00",
+  "updated": "2026-12-25T10:27:30.199688+00:00",
   "stories": [
+    {
+      "title": "Camilla to miss traditional service at Sandringham due to flu",
+      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+      "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-25T10:20:35+00:00"
+    },
+    {
+      "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+      "summary": "Batter’s procedure the result of non-contagious illness He is recovering in Johannesburg hospital Asa Tribe has been ruled out of the remainder of England’s Test series against South Africa after undergoing what has been",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-25T10:04:01+00:00"
+    },
+    {
+      "title": "UK records its mildest Christmas Day morning on record",
+      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+      "summary": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-25T09:58:08+00:00"
+    },
+    {
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-25T09:57:25+00:00"
+    },
+    {
+      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar event",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-25T09:45:58+00:00"
+    },
+    {
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-25T09:43:10+00:00"
+    },
+    {
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "source": "BBC News",
+      "category": "Science",
+      "published": "2026-12-25T09:14:22+00:00"
+    },
+    {
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summe",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-25T08:50:57+00:00"
+    },
+    {
+      "title": "The 26 best sports photos of 2026 - and the stories behind them",
+      "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+      "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-25T08:35:33+00:00"
+    },
+    {
+      "title": "How the West's new animal arrivals are settling in",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+      "source": "BBC News",
+      "category": "Science",
+      "published": "2026-12-25T08:32:25+00:00"
+    },
+    {
+      "title": "BBC Sport's big cricket quiz of the year",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+      "summary": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-25T08:25:35+00:00"
+    },
+    {
+      "title": "What is it like to play sport on Christmas Day?",
+      "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-25T08:13:50+00:00"
+    },
+    {
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largel",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-25T08:00:48+00:00"
+    },
+    {
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-25T08:00:47+00:00"
+    },
+    {
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-25T08:00:47+00:00"
+    },
+    {
+      "title": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve",
+      "summary": "Houston beat Philadelphia 17-13 on Christmas Eve Stroud finds Harrison for winner with 46 seconds left Eagles sink to fourth straight loss before sparse crowd A chance to win on the road in a dreary, sloppy game in front",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-25T06:19:46+00:00"
+    },
+    {
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-25T06:00:45+00:00"
+    },
+    {
+      "title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
+      "summary": "A moonshot experiment proved that human and yeast cells were controlled by similar genes – which are shared, therefore, by all life forms in between When the Guardian asked me to write something about my “best year” in s",
+      "source": "The Guardian",
+      "category": "Science",
+      "published": "2026-12-25T06:00:45+00:00"
+    },
+    {
+      "title": "Owner of 'best beach hut' explains Britain's obsession with them",
+      "url": "https://www.bbc.co.uk/news/articles/cm62plg9j85jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sebastian Blair, who waited nine years to get his beach hut, calls them a \"quirky, British thing\".",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-25T05:38:55+00:00"
+    },
+    {
+      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+      "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australia",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-25T05:24:13+00:00"
+    },
+    {
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be ",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-25T05:00:46+00:00"
+    },
+    {
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing w",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-25T05:00:45+00:00"
+    },
+    {
+      "title": "Experience: I turned myself into a human chatbot",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, ad",
+      "source": "The Guardian",
+      "category": "Technology",
+      "published": "2026-12-25T05:00:44+00:00"
+    },
     {
       "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
       "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy",
+      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have en",
       "source": "The Guardian",
       "category": "World",
-      "published": "2026-12-25T00:36:33+00:00"
+      "published": "2026-12-25T04:15:30+00:00"
+    },
+    {
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas cea",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-25T02:59:32+00:00"
+    },
+    {
+      "title": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
+      "summary": "Six-time All-Star takes $56m less than maximum salary Four-year extension keeps center in New York until 2031 Defending NBA champions off to disappointing 15-15 start Karl-Anthony Towns has agreed to a four-year, $220m c",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-25T02:25:18+00:00"
+    },
+    {
+      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+      "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies of two men w",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-25T02:23:50+00:00"
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-25T01:21:15+00:00"
     },
     {
       "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
@@ -17,6 +233,14 @@
       "source": "The Guardian",
       "category": "Technology",
       "published": "2026-12-25T00:33:24+00:00"
+    },
+    {
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-25T00:22:28+00:00"
     },
     {
       "title": "Paul knocked out before farcical KSI confrontation",
@@ -45,18 +269,10 @@
     {
       "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
       "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
-      "summary": "Frenchman flattens Paul with one second left in sixth Anthony Joshua watches from ringside in Dubai Cameron beats Mayer again to retain unified titles Jake Paul’s second career as a prizefighter was left at a crossroads ",
+      "summary": "YouTuber-turned-boxer knocked out cold in sixth Anthony Joshua, Yamine Lamal watch from ringside Britain’s Cameron beats Mayer again to retain title In pictures: Jake Paul’s Christmas knockout nightmare Jake Paul’s secon",
       "source": "The Guardian",
       "category": "Sport",
       "published": "2026-12-24T23:25:20+00:00"
-    },
-    {
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-24T23:14:29+00:00"
     },
     {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
@@ -101,7 +317,7 @@
     {
       "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
       "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-      "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island.",
       "source": "BBC News",
       "category": "Science",
       "published": "2026-12-24T22:02:12+00:00"
@@ -171,14 +387,6 @@
       "published": "2026-12-24T20:00:32+00:00"
     },
     {
-      "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
-      "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
-      "summary": "The Glamorgan batter excelled in the tricky No 3 spot and it would be cruel if illness ruled him out of the second Test England go into the second Test knowing the opportunity to win the series is here and now. They will",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-24T20:00:32+00:00"
-    },
-    {
       "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
       "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
@@ -243,14 +451,6 @@
       "published": "2026-12-24T18:55:21+00:00"
     },
     {
-      "title": "Draper won't make injury comeback in Australia",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-      "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-24T18:41:07+00:00"
-    },
-    {
       "title": "Couple told to move caravan parked outside their flood-wrecked home",
       "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
       "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
@@ -259,28 +459,12 @@
       "published": "2026-12-24T18:33:42+00:00"
     },
     {
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar event",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-24T18:29:53+00:00"
-    },
-    {
       "title": "Planned strike by tube workers on New Year’s Eve called off",
       "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
       "summary": "Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal A planned strike by London Underground workers on New Year’s Eve has been suspended. Members of the Transport Sala",
       "source": "The Guardian",
       "category": "UK",
       "published": "2026-12-24T18:16:54+00:00"
-    },
-    {
-      "title": "Warning for festive swims as large waves and high tides forecast",
-      "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
-      "summary": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-24T18:10:35+00:00"
     },
     {
       "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
@@ -315,14 +499,6 @@
       "published": "2026-12-24T17:33:06+00:00"
     },
     {
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-24T17:14:35+00:00"
-    },
-    {
       "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
       "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
       "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to ",
@@ -337,14 +513,6 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-24T16:58:08+00:00"
-    },
-    {
-      "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-      "summary": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the Ameri",
-      "source": "The Guardian",
-      "category": "Business",
-      "published": "2026-12-24T16:49:27+00:00"
     },
     {
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -363,44 +531,12 @@
       "published": "2026-12-24T16:28:41+00:00"
     },
     {
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-24T16:25:39+00:00"
-    },
-    {
       "title": "All Thanet beaches reopen after oil pollution",
       "url": "https://www.bbc.co.uk/news/articles/cxvggl1gqmlzo?at_medium=RSS&at_campaign=rss",
       "summary": "The council warns that oil deposits may remain on beaches and could be hidden beneath the sand.",
       "source": "BBC News",
       "category": "UK",
       "published": "2026-12-24T16:08:39+00:00"
-    },
-    {
-      "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-      "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
-      "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-24T16:00:27+00:00"
-    },
-    {
-      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
-      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
-      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-24T16:00:27+00:00"
-    },
-    {
-      "title": "Is Barrett the biggest signing in Prem history?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-24T15:50:15+00:00"
     },
     {
       "title": "Hollywood stunt co-ordinator on his dream job",
@@ -539,14 +675,6 @@
       "published": "2026-12-24T14:00:27+00:00"
     },
     {
-      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-      "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-      "summary": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or ",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-24T14:00:26+00:00"
-    },
-    {
       "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
       "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
       "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost all brownfield housing sites from rules",
@@ -571,28 +699,12 @@
       "published": "2026-12-24T13:56:24+00:00"
     },
     {
-      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas cea",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-24T13:52:43+00:00"
-    },
-    {
       "title": "Stunning supermoon lights up Christmas Eve sky",
       "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
       "summary": "Met Office says December’s ‘cold moon’, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky",
       "source": "The Guardian",
       "category": "Science",
       "published": "2026-12-24T13:51:01+00:00"
-    },
-    {
-      "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
-      "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
-      "summary": "Joe Root to ‘wait until the toss and see where we land’ Jordon Cox trains with the gloves before Boxing Day Test Seven years after England were ravaged by illness in the run-up to their Test match at Centurion the fear o",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-24T13:48:25+00:00"
     },
     {
       "title": "Giant airship company goes into administration",
@@ -609,14 +721,6 @@
       "source": "The Guardian",
       "category": "Business",
       "published": "2026-12-24T13:33:50+00:00"
-    },
-    {
-      "title": "How England might reshuffle with Tribe 'in isolation' after illness",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-24T13:26:21+00:00"
     },
     {
       "title": "What is a Santa rally and why does it happen?",
@@ -737,14 +841,6 @@
       "source": "The Guardian",
       "category": "UK",
       "published": "2026-12-24T12:02:41+00:00"
-    },
-    {
-      "title": "Norwich name Tomasson head coach in Clement's absence",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-24T12:00:35+00:00"
     },
     {
       "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
@@ -875,14 +971,6 @@
       "published": "2026-12-24T09:11:00+00:00"
     },
     {
-      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-      "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-24T08:50:31+00:00"
-    },
-    {
       "title": "The big sports quiz of the year: 26 questions about 26 sports in 2026",
       "url": "https://www.theguardian.com/sport/2026/dec/24/big-sports-quiz-year-2026-world-cups-winter-olympics-tournaments",
       "summary": "It was a year of World Cups, Winter Olympics, new faces and old foes. Were you paying attention? • This article was amended on 24 December 2026. In an earlier version, question six said that Wales’ victory over New Zeala",
@@ -911,7 +999,7 @@
       "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
       "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Brands has said it is likely to recommend ",
       "source": "The Guardian",
-      "category": "World",
+      "category": "Business",
       "published": "2026-12-24T07:55:50+00:00"
     },
     {
@@ -945,14 +1033,6 @@
       "source": "The Guardian",
       "category": "Technology",
       "published": "2026-12-24T07:00:54+00:00"
-    },
-    {
-      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
-      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
-      "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-24T06:59:34+00:00"
     },
     {
       "title": "How a small audio drama studio is landing big names",
@@ -993,14 +1073,6 @@
       "source": "BBC Sport",
       "category": "Sport",
       "published": "2026-12-24T06:22:07+00:00"
-    },
-    {
-      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
-      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-24T06:20:16+00:00"
     },
     {
       "title": "Beavers return to valley after 500-year absence",
@@ -1123,22 +1195,6 @@
       "published": "2026-12-24T01:50:32+00:00"
     },
     {
-      "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-      "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-      "summary": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December Andy Burnham has reiterated his promise to offer every rough sleeper in England a route off the streets in ",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-24T00:01:46+00:00"
-    },
-    {
-      "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
-      "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
-      "summary": "Van Gerwen beats Keane Barry despite eye infection Wessel Nijman, Ryan Searle and Luke Woodhouse all out Michael van Gerwen saw off Ireland’s Keane Barry 3-1 to reach the last 32 at the PDC World Championship – but a num",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-23T23:14:57+00:00"
-    },
-    {
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
       "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
       "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
@@ -1193,14 +1249,6 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-23T19:55:03+00:00"
-    },
-    {
-      "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
-      "summary": "Matthew Torbitt given suspended jail term for wrongly claiming parliamentary expenses A former Labour aide has been sentenced after admitting fraud in relation to his parliamentary expenses. Matthew Torbitt, a prominent ",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-23T19:04:54+00:00"
     },
     {
       "title": "Translator used local dialects in Welsh-dubbed Star Wars",
@@ -1355,6 +1403,14 @@
       "published": "2026-12-23T12:36:17+00:00"
     },
     {
+      "title": "Can you name Prem rugby's all-time top try-scorers?",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo?at_medium=RSS&at_campaign=rss",
+      "summary": "After Christian Wade equalled the Prem's all-time try-scoring record, can you name the other players who make up the top 10?",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-23T12:10:10+00:00"
+    },
+    {
       "title": "King George VI Chase 2026: horse-by-horse guide to all the runners",
       "url": "https://www.theguardian.com/sport/2026/dec/23/king-george-vi-chase-2026-horse-racing-boxing-day-kitzbuhel-lulamba-banbridge",
       "summary": "Kitzbuhel starts as favourite for the big Boxing Day race at Kempton, but Lulamba and Banbridge lead the challengers Age: 10. Trainer: Joseph O’Brien. Jockey: Sean Bowen Continue reading...",
@@ -1385,62 +1441,6 @@
       "source": "BBC News",
       "category": "Science",
       "published": "2026-12-23T10:18:51+00:00"
-    },
-    {
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, acco",
-      "source": "The Guardian",
-      "category": "Technology",
-      "published": "2026-12-23T10:03:28+00:00"
-    },
-    {
-      "title": "The impact of Elon Musk’s aid cuts is beginning to emerge. And the bodycount is rising | Justice Malala",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
-      "summary": "The billionaire businessman was warned that his decimation of USAID would lead to unnecessary deaths. He must be held accountable Elon Musk can’t seem to stop obsessively scratching at the scab of his reckless decimation",
-      "source": "The Guardian",
-      "category": "Business",
-      "published": "2026-12-23T10:00:30+00:00"
-    },
-    {
-      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-      "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
-      "summary": "As Andrew Garfield brings the OpenAI founder to the screen in Artificial, experts reveal the true story of the man dubbed ‘the Oppenheimer of our age’ It was love at first byte. It emerged on Sunday that artificial intel",
-      "source": "The Guardian",
-      "category": "Technology",
-      "published": "2026-12-23T10:00:29+00:00"
-    },
-    {
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "source": "BBC News",
-      "category": "Business",
-      "published": "2026-12-23T09:57:01+00:00"
-    },
-    {
-      "title": "Final supermoon of 2026 to brighten UK skies tonight",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "source": "BBC News",
-      "category": "Science",
-      "published": "2026-12-23T09:18:38+00:00"
-    },
-    {
-      "title": "‘Greens will rise again’: why Zack Polanski believes his party is still relevant – podcast",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast",
-      "summary": "The leader of the Green party of England and Wales sits down with the Guardian’s Peter Walker to look back at the highs and lows of 2026, from winning the Gorton and Denton byelection to the controversial ‘Zionism is rac",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-23T09:00:29+00:00"
-    },
-    {
-      "title": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/gobowen-railway-station-closure-community-hub-station",
-      "summary": "Locals say staff and cafe training young people with special needs helped make Gobowen ‘more than a station’ The sign strapped to the fence at Gobowen railway station tells passengers they can now simply tap in and out t",
-      "source": "The Guardian",
-      "category": "Business",
-      "published": "2026-12-23T09:00:28+00:00"
     }
   ]
 }

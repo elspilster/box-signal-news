@@ -1,14 +1,374 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026-12-31T21:23:17.253328+00:00",
+  "date": "2027-01-01",
+  "updated": "2027-01-01T06:50:01.586153+00:00",
   "stories": [
     {
-      "title": "Child killer Mary Bell has died, BBC understands",
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T06:39:10+00:00"
+    },
+    {
+      "title": "Meteor shower to light up sky",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meteor shower lights up sky",
+      "source": "BBC News",
+      "category": "Science",
+      "published": "2027-01-01T06:39:03+00:00"
+    },
+    {
+      "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2026",
+      "url": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
+      "summary": "NHS data analysis alarms public health experts who fear government has axed plan forcing retailers to sell healthier food More than 1,000 children with obesity aged four and under were treated in hospital in England last",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2027-01-01T06:00:13+00:00"
+    },
+    {
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicl",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2027-01-01T06:00:13+00:00"
+    },
+    {
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies ",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2027-01-01T06:00:11+00:00"
+    },
+    {
+      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+      "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a ",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2027-01-01T05:27:42+00:00"
+    },
+    {
+      "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+      "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for ",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2027-01-01T05:00:10+00:00"
+    },
+    {
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft l",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2027-01-01T05:00:10+00:00"
+    },
+    {
+      "title": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+      "summary": "Baltimore Ravens 30-37 Cincinnati Bengals (OT) MVP contender throws for 410 yards and four TDs Baltimore fumble with less than a minute to go Joe Burrow passed for 410 yards and four touchdowns, including an eight-yard s",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2027-01-01T04:57:47+00:00"
+    },
+    {
+      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+      "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trust",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2027-01-01T04:55:18+00:00"
+    },
+    {
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Ware",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2027-01-01T04:54:27+00:00"
+    },
+    {
+      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+      "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader i",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2027-01-01T04:49:47+00:00"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2027-01-01T04:10:27+00:00"
+    },
+    {
+      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T04:01:24+00:00"
+    },
+    {
+      "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+      "url": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
+      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2027-01-01T03:00:07+00:00"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2027-01-01T02:52:11+00:00"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2027-01-01T02:43:08+00:00"
+    },
+    {
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the ",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2027-01-01T02:26:31+00:00"
+    },
+    {
+      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+      "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over h",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2027-01-01T02:11:14+00:00"
+    },
+    {
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T02:07:11+00:00"
+    },
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2027-01-01T01:43:18+00:00"
+    },
+    {
+      "title": "Why your hangover might feel especially bad - and food swaps to try today",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T01:43:13+00:00"
+    },
+    {
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Here is what you need to know about the payment that millions will receive from January.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T01:36:19+00:00"
+    },
+    {
+      "title": "Four things to consider as energy prices soar",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T01:34:37+00:00"
+    },
+    {
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2027-01-01T01:08:55+00:00"
+    },
+    {
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for ",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2027-01-01T01:02:27+00:00"
+    },
+    {
+      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T00:23:20+00:00"
+    },
+    {
+      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T00:15:13+00:00"
+    },
+    {
+      "title": "Niche sports are what the Olympics is all about – so please don’t cut them from the 2032 Games | Joe Hinchliffe",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games",
+      "summary": "When else are you going to develop a sudden interest in modern pentathlon, rhythmic gymnastics or slalom paddle? To begin, a confession: I had no idea what modern pentathlon was until I looked it up just now. This, howev",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2027-01-01T00:07:01+00:00"
+    },
+    {
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T00:03:35+00:00"
+    },
+    {
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2027-01-01T00:03:29+00:00"
+    },
+    {
+      "title": "27 for 2027: unmissable sporting events over the next 12 months",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
+      "summary": "Coming soon: a home men’s and women’s Ashes, a European Ryder Cup, a Women’s World Cup in Brazil and a men’s Rugby World Cup in Australia The first grand slam of the year will, to some extent, be defined by absence, with",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2027-01-01T00:01:03+00:00"
+    },
+    {
+      "title": "Premier League: 10 things to look out for this weekend",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "summary": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would pro",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2027-01-01T00:00:05+00:00"
+    },
+    {
+      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing o",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2027-01-01T00:00:05+00:00"
+    },
+    {
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+      "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-31T23:30:03+00:00"
+    },
+    {
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-31T23:20:27+00:00"
+    },
+    {
+      "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+      "summary": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-31T23:12:11+00:00"
+    },
+    {
+      "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+      "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-31T23:01:49+00:00"
+    },
+    {
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages a",
+      "source": "The Guardian",
+      "category": "World",
+      "published": "2026-12-31T22:45:18+00:00"
+    },
+    {
+      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related inciden",
+      "source": "The Guardian",
+      "category": "Sport",
+      "published": "2026-12-31T22:14:30+00:00"
+    },
+    {
+      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+      "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, B",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-31T22:14:26+00:00"
+    },
+    {
+      "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
+      "summary": "Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-31T22:07:12+00:00"
+    },
+    {
+      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-31T22:01:34+00:00"
+    },
+    {
+      "title": "Child killer Mary Bell has died",
       "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
       "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
       "source": "BBC News",
       "category": "UK",
-      "published": "2026-12-31T21:13:30+00:00"
+      "published": "2026-12-31T21:54:34+00:00"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC News",
+      "category": "World",
+      "published": "2026-12-31T21:46:27+00:00"
+    },
+    {
+      "title": "New year celebrations around the world – in pictures",
+      "url": "https://www.theguardian.com/uk-news/gallery/2026/dec/31/new-year-celebrations-around-the-world-in-pictures",
+      "summary": "Revellers across the globe welcome the arrival of 2027 with spectacular fireworks and festivities Continue reading...",
+      "source": "The Guardian",
+      "category": "UK",
+      "published": "2026-12-31T21:44:20+00:00"
     },
     {
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -17,6 +377,14 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-31T21:09:02+00:00"
+    },
+    {
+      "title": "Murder arrest as Battersea stab victim named",
+      "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
+      "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+      "source": "BBC News",
+      "category": "UK",
+      "published": "2026-12-31T21:08:31+00:00"
     },
     {
       "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
@@ -43,9 +411,9 @@
       "published": "2026-12-31T20:27:00+00:00"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed ",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-31T20:15:31+00:00"
@@ -83,30 +451,6 @@
       "published": "2026-12-31T19:07:30+00:00"
     },
     {
-      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crow",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-31T19:04:51+00:00"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-31T18:59:27+00:00"
-    },
-    {
-      "title": "Woman caught smuggling £400,000 worth of cannabis from Thailand to UK",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg75y3nw9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Charlie Griffiths, 25, claimed she had been on holiday when she was stopped at London Heathrow Airport.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T18:56:13+00:00"
-    },
-    {
       "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
       "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
       "summary": "Za’Darius Smith could miss next game after skirmish Pearce has pending criminal case after February arrest 23-year-old was charged in domestic violence incident The Atlanta Falcons released former first-round draft pick ",
@@ -123,19 +467,11 @@
       "published": "2026-12-31T18:24:38+00:00"
     },
     {
-      "title": "Teen dead and eight hurt after car crashes with bus",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T18:24:35+00:00"
-    },
-    {
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
       "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Entertainment",
       "published": "2026-12-31T18:12:13+00:00"
     },
     {
@@ -159,7 +495,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "source": "BBC News",
-      "category": "World",
+      "category": "Science",
       "published": "2026-12-31T17:53:40+00:00"
     },
     {
@@ -227,19 +563,11 @@
       "published": "2026-12-31T17:00:01+00:00"
     },
     {
-      "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
-      "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
-      "summary": "Latest trend has seen hundreds of young men gather across Liverpool, Plymouth and Belfast to compete based on physical appearance Boys and young men with razor-sharp cheekbones are meeting up on high streets across Brita",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-31T16:42:18+00:00"
-    },
-    {
       "title": "Wildcats breed in England for first time in a century",
       "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
       "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Science",
       "published": "2026-12-31T16:30:59+00:00"
     },
     {
@@ -259,22 +587,6 @@
       "published": "2026-12-31T16:15:00+00:00"
     },
     {
-      "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-      "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss Unai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Association against Tyrone Mings’ red card that triggered Live",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-31T16:00:00+00:00"
-    },
-    {
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages a",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-31T15:55:50+00:00"
-    },
-    {
       "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
       "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
       "summary": "London receives four times more investment per person from public financial institutions than West Midlands, research by Demos finds Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain",
@@ -287,7 +599,7 @@
       "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
       "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it? Millions of households face an “intolerable” winter payi",
       "source": "The Guardian",
-      "category": "UK",
+      "category": "Business",
       "published": "2026-12-31T15:46:13+00:00"
     },
     {
@@ -303,7 +615,7 @@
       "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
       "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates",
       "source": "The Guardian",
-      "category": "UK",
+      "category": "Technology",
       "published": "2026-12-31T15:45:21+00:00"
     },
     {
@@ -339,44 +651,12 @@
       "published": "2026-12-31T15:08:33+00:00"
     },
     {
-      "title": "Google Maps waterfall joke got 'a bit out of hand'",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Google is investigating reviews and photos of the so-called waterfall in Levenshulme.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T15:08:20+00:00"
-    },
-    {
-      "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
-      "summary": "Prominent former family lawyer Melanie Carew was found dead at her home in south London on Monday A prominent former family lawyer who was allegedly killed by her son helped “countless women flee the violence of men” thr",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-31T15:02:37+00:00"
-    },
-    {
       "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
       "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
       "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Entertainment",
       "published": "2026-12-31T14:57:33+00:00"
-    },
-    {
-      "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o?at_medium=RSS&at_campaign=rss",
-      "summary": "About 5,000 fireworks will be launched from Edinburgh Castle to celebrate the new year.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T14:53:37+00:00"
-    },
-    {
-      "title": "Teenage driver dies after car collides with bus in Dudley",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/boy-teenager-dies-after-crashing-renault-clio-car-bus-dudley",
-      "summary": "Several people injured after Renault Clio driven by 17-year-old boy collides with bus on Sedgley Road A 17-year-old boy has died and eight people are being treated in hospital after the car he was driving collided with a",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-31T14:36:56+00:00"
     },
     {
       "title": "China accused of crackdown on unofficial Christian groups in 2026",
@@ -395,22 +675,6 @@
       "published": "2026-12-31T14:09:59+00:00"
     },
     {
-      "title": "Father 'shocked' as childminder who left more than 20 children alone eligible for early release",
-      "url": "https://www.bbc.co.uk/news/articles/ckdddergn52do?at_medium=RSS&at_campaign=rss",
-      "summary": "Amanda Mathewson could serve just 15% of her two-year sentence for neglecting children in Dunfermline.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T14:07:42+00:00"
-    },
-    {
-      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-      "summary": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in Yorkshire Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker sure",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-31T14:06:04+00:00"
-    },
-    {
       "title": "Farke signs new Leeds deal until 2029",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
       "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
@@ -423,7 +687,7 @@
       "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
       "summary": "Zia Yusuf questioned over claim broadcaster is suffering from a lack of public trust Reform UK has been challenged over its plan to put BBC services including Radio 4 behind a paywall, as Nigel Farage’s party placed the ",
       "source": "The Guardian",
-      "category": "Business",
+      "category": "UK",
       "published": "2026-12-31T13:49:49+00:00"
     },
     {
@@ -451,44 +715,12 @@
       "published": "2026-12-31T13:30:45+00:00"
     },
     {
-      "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
-      "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some d",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-31T13:05:52+00:00"
-    },
-    {
       "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
       "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
       "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt ",
       "source": "The Guardian",
       "category": "World",
       "published": "2026-12-31T13:05:51+00:00"
-    },
-    {
-      "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-      "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ Cabinet papers: Australian military was a",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-31T13:05:51+00:00"
-    },
-    {
-      "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispu",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-31T13:05:50+00:00"
-    },
-    {
-      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-      "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former min",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-31T13:05:50+00:00"
     },
     {
       "title": "Championship transfer window - your club-by-club guide",
@@ -499,28 +731,12 @@
       "published": "2026-12-31T12:49:00+00:00"
     },
     {
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T12:34:04+00:00"
-    },
-    {
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-31T12:33:17+00:00"
-    },
-    {
-      "title": "Crowd cheers as off-duty officer detains suspect",
-      "url": "https://www.bbc.co.uk/news/articles/cky99v47yz55o?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say the teenager was being chased by a beat officer on a bicycle.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T12:18:39+00:00"
     },
     {
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
@@ -571,22 +787,6 @@
       "published": "2026-12-31T11:55:47+00:00"
     },
     {
-      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
-      "summary": "Social media users contacted the police after Clarke posted footage of himself driving erratically.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T11:53:09+00:00"
-    },
-    {
-      "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
-      "url": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss",
-      "summary": "'Hostile activity' ruled out after HMS Glasgow warship flooded",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T11:49:13+00:00"
-    },
-    {
       "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
       "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
       "summary": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive for",
@@ -635,14 +835,6 @@
       "published": "2026-12-31T11:07:32+00:00"
     },
     {
-      "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published": "2026-12-31T11:04:17+00:00"
-    },
-    {
       "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
       "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
       "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt o",
@@ -657,14 +849,6 @@
       "source": "BBC News",
       "category": "World",
       "published": "2026-12-31T10:52:37+00:00"
-    },
-    {
-      "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T10:50:55+00:00"
     },
     {
       "title": "Dropped spinner Lyon in Australia plans for India",
@@ -719,7 +903,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Business",
       "published": "2026-12-31T09:21:59+00:00"
     },
     {
@@ -759,7 +943,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
       "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Business",
       "published": "2026-12-31T08:11:04+00:00"
     },
     {
@@ -843,28 +1027,12 @@
       "published": "2026-12-31T06:45:43+00:00"
     },
     {
-      "title": "Antique pistols dating back to 1700s stolen",
-      "url": "https://www.bbc.co.uk/news/articles/cmq880xgnn48o?at_medium=RSS&at_campaign=rss",
-      "summary": "Devon and Cornwall Police make the appeal for witnesses following the burglary.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T06:28:01+00:00"
-    },
-    {
       "title": "Tribe could have lost some sight in right eye without Christmas operation",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
       "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
       "source": "BBC Sport",
       "category": "Sport",
       "published": "2026-12-31T06:23:35+00:00"
-    },
-    {
-      "title": "'Amazing' marble-like creatures appear on beaches",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55q7ze8vro?at_medium=RSS&at_campaign=rss",
-      "summary": "Hundreds of sea gooseberries - usually spotted in the summer - wash up on South Shields beaches.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T06:19:49+00:00"
     },
     {
       "title": "Astronaut wants to inspire more girls into space",
@@ -931,14 +1099,6 @@
       "published": "2026-12-31T06:00:42+00:00"
     },
     {
-      "title": "WW1 soldier to get headstone a century after death",
-      "url": "https://www.bbc.co.uk/news/articles/c6177q810lnko?at_medium=RSS&at_campaign=rss",
-      "summary": "Pte Leopold Sheldrake has lain in an unmarked grave in south-east London since his death in 1920.",
-      "source": "BBC News",
-      "category": "UK",
-      "published": "2026-12-31T05:50:53+00:00"
-    },
-    {
       "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
       "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
       "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The",
@@ -971,22 +1131,6 @@
       "published": "2026-12-31T05:00:41+00:00"
     },
     {
-      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-31T04:49:39+00:00"
-    },
-    {
-      "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
-      "summary": "Spinner discarded for Test series against New Zealand Smith hinted retirement is near after Boxing Day Test Australia are set to drag Nathan Lyon back from the international wilderness to join their web of spinners assem",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-31T04:37:39+00:00"
-    },
-    {
       "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
       "url": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
       "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful s",
@@ -1007,7 +1151,7 @@
       "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
       "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Entertainment",
       "published": "2026-12-31T01:57:48+00:00"
     },
     {
@@ -1031,7 +1175,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
       "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
       "source": "BBC News",
-      "category": "UK",
+      "category": "Science",
       "published": "2026-12-31T00:10:50+00:00"
     },
     {
@@ -1065,14 +1209,6 @@
       "source": "BBC Sport",
       "category": "Sport",
       "published": "2026-12-30T23:59:26+00:00"
-    },
-    {
-      "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
-      "summary": "Anderson routs Gurney; Smith’s 170 finish sinks Bunting Humphries, Gilding, Joyce and Soutar reach last eight Gary Anderson kept alive his bid to become the oldest ever PDC world champion, breezing past Daryl Gurney 4-0 ",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-30T23:58:07+00:00"
     },
     {
       "title": "Man Utd starting to play like a Pochettino team - Hart",
@@ -1115,12 +1251,12 @@
       "published": "2026-12-30T23:08:07+00:00"
     },
     {
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Mia",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-30T22:27:55+00:00"
+      "title": "Musetti beats Djokovic for £5.7m Six Kings win",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
+      "summary": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.7m in the Six Kings Slam exhibition tournament in Riyadh.",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published": "2026-12-30T22:49:42+00:00"
     },
     {
       "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
@@ -1163,14 +1299,6 @@
       "published": "2026-12-30T18:30:32+00:00"
     },
     {
-      "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
-      "summary": "Jockey takes yearly total to 307 winners at Newcastle ‘That was cool and a good feeling as I crossed the line’ Billy Loughnane, racing’s latest jockey sensation, passed Sir Anthony McCoy’s British calendar year record of",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-30T18:23:17+00:00"
-    },
-    {
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
@@ -1199,7 +1327,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
       "source": "BBC News",
-      "category": "World",
+      "category": "Entertainment",
       "published": "2026-12-30T17:50:01+00:00"
     },
     {
@@ -1235,44 +1363,12 @@
       "published": "2026-12-30T15:32:19+00:00"
     },
     {
-      "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
-      "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
-      "summary": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact When an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by Pale",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-30T15:00:23+00:00"
-    },
-    {
       "title": "Butterfly numbers booming in an 'unlikely spot'",
       "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
       "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
       "source": "BBC News",
       "category": "Science",
       "published": "2026-12-30T14:14:11+00:00"
-    },
-    {
-      "title": "There is a sense of Australian cricket falling apart after miserable year to forget | Geoff Lemon",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
-      "summary": "As a Test team, Australia have had a dismal 2026, a year that was hyped as the start of a legacy-defining odyssey A year and three days ago, during England’s victory lap at the Melbourne Cricket Ground, the celebration w",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-30T14:00:26+00:00"
-    },
-    {
-      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-      "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded th",
-      "source": "The Guardian",
-      "category": "Technology",
-      "published": "2026-12-30T14:00:25+00:00"
-    },
-    {
-      "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-      "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
-      "summary": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge ‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’ Keir Starmer’s former policy ch",
-      "source": "The Guardian",
-      "category": "UK",
-      "published": "2026-12-30T13:00:22+00:00"
     },
     {
       "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
@@ -1287,7 +1383,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
       "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
       "source": "BBC News",
-      "category": "World",
+      "category": "Entertainment",
       "published": "2026-12-30T12:51:21+00:00"
     },
     {
@@ -1323,14 +1419,6 @@
       "published": "2026-12-30T11:57:34+00:00"
     },
     {
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-30T11:50:23+00:00"
-    },
-    {
       "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
       "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
       "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of ",
@@ -1351,96 +1439,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-30T10:47:35+00:00"
-    },
-    {
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-30T10:28:38+00:00"
-    },
-    {
-      "title": "New woodland on course for half a million trees",
-      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-      "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
-      "source": "BBC News",
-      "category": "Science",
-      "published": "2026-12-30T10:19:59+00:00"
-    },
-    {
-      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
-      "url": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
-      "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sou",
-      "source": "The Guardian",
-      "category": "Science",
-      "published": "2026-12-30T09:33:30+00:00"
-    },
-    {
-      "title": "Emma Raducanu confident in body before latest comeback at United Cup",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
-      "summary": "Briton scheduled to play for GB in Sydney World No 107 returning after lengthy absence Emma Raducanu says she is “confident in my body” as she prepares to make her long-awaited return from injury at the United Cup this w",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-30T08:45:05+00:00"
-    },
-    {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "source": "BBC News",
-      "category": "World",
-      "published": "2026-12-30T08:25:19+00:00"
-    },
-    {
-      "title": "AI agents could be tasked with running disinformation drives, experts warn",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-      "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networ",
-      "source": "The Guardian",
-      "category": "Technology",
-      "published": "2026-12-30T08:00:16+00:00"
-    },
-    {
-      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-      "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recessi",
-      "source": "The Guardian",
       "category": "Business",
-      "published": "2026-12-30T08:00:15+00:00"
-    },
-    {
-      "title": "How raising cows taught city school kids about their food",
-      "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-      "summary": "How four city school teenagers raised calves and took them to the abattoir",
-      "source": "BBC News",
-      "category": "Science",
-      "published": "2026-12-30T07:25:07+00:00"
-    },
-    {
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "published": "2026-12-30T07:09:20+00:00"
-    },
-    {
-      "title": "'The space mission that's kept me awake at night'",
-      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "source": "BBC News",
-      "category": "Science",
-      "published": "2026-12-30T06:05:25+00:00"
-    },
-    {
-      "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
-      "summary": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, ",
-      "source": "The Guardian",
-      "category": "Sport",
-      "published": "2026-12-30T06:00:14+00:00"
+      "published": "2026-12-30T10:47:35+00:00"
     }
   ]
 }
